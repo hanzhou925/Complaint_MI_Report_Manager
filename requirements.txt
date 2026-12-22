@@ -1,0 +1,7 @@
+# Optional production dependencies. Use your approved Python environment.
+playwright
+google-cloud-bigquery
+google-api-core
+db-dtypes
+openpyxl
+pywin32; sys_platform == "win32"
