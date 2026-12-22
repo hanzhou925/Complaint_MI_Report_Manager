@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="token" content="__NONCE__"><title>Complaint MI · Report Manager</title>
+<link rel="stylesheet" href="/style.css"><script defer src="/ui.js"></script></head>
+<body>
+<header><div class="shell header">
+<div class="brand"><svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#167668"/><path d="M9 25V15m6 10V9m6 16V18m6 7V12" stroke="#fff" stroke-width="3.4"/></svg>Complaint MI <span>Report Manager</span></div>
+<nav><button data-tab="setup" class="selected">报告设置</button><button data-tab="monitor">运行进度<i id="busy"></i></button><button data-tab="history">历史记录</button></nav>
+<button id="folder" class="subtle" title="打开运行目录"><span data-icon="folder"></span>输出目录</button>
+</div></header>
+<main class="shell">
+<section id="setup">
+<div class="heading"><div><div class="eyebrow">MONTHLY REPORT</div><h1>新建月报</h1></div>
+<button id="resumeLast" hidden><span data-icon="rotate"></span>继续上次运行</button></div>
+<div class="layout"><div class="column">
+<article><h2><span data-icon="sliders"></span>运行设置</h2>
+<div class="grid" id="settings">
+<label>运行模式<select id="mode"><option value="demo">体验示例 · 离线</option><option value="live">正式运行 · Productivity Suite</option><option value="preview">仅计算与排版 · 无 AI</option><option value="replay">使用已有 AI 回复</option></select></label>
+<label>报告月份<input type="month" id="month" required></label>
+<label>数据源<select id="source"><option value="csv">本地 CSV</option><option value="bigquery">BigQuery</option></select></label>
+<label>数据快照 <small>BigQuery 留空取最新</small><input type="date" id="snapshot"></label>
+</div>
+<div id="modeHint" class="note"></div><div id="sources"></div>
+</article>
+<article><div class="row"><h2><span data-icon="layers"></span>报告板块</h2><button class="text" id="selectAll">选择全部</button></div>
+<p class="help">按下列顺序生成合并报告。使用右侧箭头调整顺序。</p>
+<div id="sections"></div>
+<div id="pagePicker"><div class="row"><strong id="pageCount"></strong><button class="text" id="choosePages">选择页面 <span data-icon="chevron"></span></button></div>
+<div id="pageList" hidden><div class="row"><input placeholder="搜索页面或 Page ID" id="query"><button class="text" id="allPages">全选</button><button class="text" id="noPages">清空</button></div><div id="checks"></div></div></div>
+<div id="extras"></div>
+</article>
+<article class="advanced"><details id="advanced"><summary><span data-icon="sliders"></span>高级设置<span data-icon="chevron"></span></summary>
+<div class="grid">
+<label>浏览器<select id="channel"><option value="msedge">Microsoft Edge</option><option value="chrome">Google Chrome</option><option value="chromium">Chromium</option></select></label>
+<label>上传分级<select id="classification"><option value="">沿用各板块配置</option><option>INTERNAL</option><option>PUBLIC</option><option>RESTRICTED</option><option>HIGHLY RESTRICTED</option></select></label>
+<label>每批最多页数 <small>0 按配置</small><input id="batch" type="number" min="0" max="38"></label>
+<label>每页标准尝试次数<input id="attempts" type="number" min="1" max="10"></label>
+<label>回复超时（秒）<input id="timeout" type="number"></label>
+<label>等待登录（秒）<input id="login_timeout" type="number"></label>
+<label>单文件上传尝试次数<input id="upload_attempts" type="number"></label>
+<label>上传重试间隔（秒）<input id="delay" type="number"></label>
+<label>分级超时（秒）<input id="classification_timeout" type="number"></label>
+<label>浏览器异常重试次数<input id="retries" type="number"></label>
+<label>Evidence 建议批量上限（MB）<input id="budget" type="number"></label>
+</div>
+<label class="toggle"><input type="checkbox" id="adaptive">按证据量缩小批次，完整保留证据</label>
+<label class="toggle"><input type="checkbox" id="recover">最后集中补跑失败页（尝试次数大于 1 时）</label>
+<details><summary>数据连接与浏览器参数</summary><p class="help">空白值沿用脚本默认设置。只填写凭证文件路径，请勿填入密码。</p><div class="grid" id="options"></div></details>
+</details></article>
+</div>
+<aside>
+<article class="review"><div class="row"><h2>本次运行</h2><span class="pill" id="typeTag"></span></div>
+<div class="summary"><div><b id="nParts">4</b><span>报告板块</span></div><div><b id="nPages">7</b><span>预计页数</span></div></div>
+<div id="recap"></div>
+<hr><h3>输出格式</h3>
+<label class="toggle"><input type="checkbox" checked disabled>独立 HTML <small>含 PPT 下载</small></label>
+<label class="toggle"><input type="checkbox" id="ppt">独立可编辑 PPTX</label>
+<label class="toggle"><input type="checkbox" id="merge">合并 HTML + PPTX</label>
+<div class="help" id="formatHint"></div>
+<div id="reportCheck" hidden></div>
+<button class="wide" id="check"><span data-icon="check"></span>检查运行环境</button>
+<button class="primary wide" id="start"><span data-icon="play"></span><span id="startLabel">运行示例</span></button>
+</article>
+<div class="local"><span data-icon="lock"></span><span>本机运行 · 进度自动保存<br>关闭网页不影响后台任务</span></div>
+</aside></div>
+</section>
+<section id="monitor" hidden>
+<div class="heading"><div><div class="eyebrow">RUN MONITOR</div><h1 id="title">运行进度</h1></div><div class="buttons" id="actions"></div></div>
+<div id="empty" class="empty">暂无运行记录</div>
+<div id="live" hidden>
+<article class="progress"><div class="row"><h2 id="overall"></h2><span id="badge"></span></div><div class="bar"><div id="fill"></div></div><div class="row muted"><span id="elapsed"></span><span id="eta"></span></div>
+<div id="connection"></div><div id="notice" class="note" hidden></div></article>
+<div class="layout">
+<div class="column"><article><h2><span data-icon="layers"></span>板块进度与输出</h2><div id="partRows"></div></article>
+<article id="analysisPanel"><div class="row"><h2>Analysis 页面</h2><select id="filter"><option value="all">全部状态</option><option value="failed">仅失败页</option><option value="done">已保存</option><option value="pending">未完成</option></select></div>
+<div id="failedQueue"></div><div id="pageRows"></div></article></div>
+<aside><article><h2><span data-icon="clock"></span>运行日志</h2><div id="events"></div></article></aside></div>
+</div></section>
+<section id="history" hidden>
+<div class="heading"><div><div class="eyebrow">RUN HISTORY</div><h1>历史记录</h1></div><button id="mergeOnly"><span data-icon="layers"></span>合并已有报告</button></div>
+<article><div id="historyList"></div></article><p class="help" id="location"></p>
+</section>
+<footer><span>Complaint MI <b>·</b> v1.0</span><span id="runtime"></span></footer>
+</main><div role="alert" id="toast" hidden></div>
+<dialog id="confirm"><h2>确认正式运行</h2><p id="confirmText"></p><div class="buttons"><button id="cancel">取消</button><button class="primary" id="send">确认并开始</button></div></dialog>
+</body></html>
