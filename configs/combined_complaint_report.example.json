@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "title": "Monthly Complaint Management Report",
+  "output_stem": "monthly_complaint_management_report_2026-06",
+  "sources": [
+    {
+      "html": "product_channel_output/complaint_key_highlights_2026-06.html",
+      "pptx": "product_channel_output/complaint_key_highlights_2026-06.pptx"
+    },
+    {
+      "html": "product_channel_output/complaint_cpk_summary_2026-06.html",
+      "pptx": "product_channel_output/complaint_cpk_summary_2026-06.pptx"
+    },
+    {
+      "html": "product_channel_output/monthly_complaint_analysis_v2_2026-06.html",
+      "pptx": "product_channel_output/monthly_complaint_analysis_v2_2026-06.pptx"
+    }
+  ]
+}

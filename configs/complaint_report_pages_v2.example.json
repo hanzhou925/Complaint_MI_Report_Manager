@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "report": {
+    "report_id": "monthly_complaint_analysis",
+    "output_stem": "monthly_complaint_analysis_v2",
+    "prompt_batch_max_pages": 4,
+    "upload_classification": "INTERNAL"
+  },
+  "pages": [
+    {
+      "page_id": "life_insurance",
+      "page_title": "Life Insurance",
+      "show_regulatory_upheld_cases": false,
+      "pain_point_group_by": "journey_grouping",
+      "filter": {
+        "all": [
+          {
+            "field": "product_channel",
+            "operator": "eq",
+            "value": "Life Insurance"
+          }
+        ]
+      },
+      "movement_table": {
+        "group_by": "complaint_reason_code",
+        "display_name": "Reason",
+        "row_label": "COMPLAINT REASON CODE",
+        "top_n": 10
+      }
+    },
+    {
+      "page_id": "hsbc_one",
+      "page_title": "Account / Savings - HSBC One",
+      "show_regulatory_upheld_cases": false,
+      "pain_point_group_by": "journey_grouping",
+      "filter": {
+        "all": [
+          {
+            "field": "product_channel",
+            "operator": "eq",
+            "value": "Account / Savings - HSBC One"
+          }
+        ]
+      },
+      "movement_table": {
+        "group_by": "journey_grouping",
+        "display_name": "Journey",
+        "row_label": "JOURNEY GROUPING",
+        "top_n": 10
+      }
+    },
+    {
+      "page_id": "credit_cards_reward_plus",
+      "page_title": "Credit Cards & Reward+",
+      "resolution_source": "ai",
+      "show_regulatory_upheld_cases": false,
+      "pain_point_group_by": "journey_grouping",
+      "filter": {
+        "all": [
+          {
+            "field": "product_channel",
+            "operator": "eq",
+            "value": "Credit Cards & Reward+"
+          }
+        ]
+      },
+      "movement_table": {
+        "group_by": "journey_grouping",
+        "display_name": "Journey",
+        "row_label": "JOURNEY GROUPING",
+        "top_n": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "report": {
+    "title": "Section 1 – Key Highlights of Customer Complaints",
+    "output_stem": "complaint_key_highlights",
+    "report_month": null,
+    "image_mth_dt": null,
+    "highlight_selection": {
+      "min_current_volume": 30,
+      "min_current_share_pct": 1,
+      "min_mom_delta": 10
+    },
+    "rbw_active_customer_column": "Active_Cust",
+    "nrc_active_customer_column": "Active_Cust_NRC",
+    "upload_classification": "INTERNAL"
+  }
+}
