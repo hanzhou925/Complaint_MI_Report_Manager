@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "report": {
+    "title": "Key Area of Issue",
+    "output_stem": "complaint_key_area",
+    "report_month": null,
+    "image_mth_dt": null,
+    "group_by": ["journey_grouping"],
+    "group_header": "Journey",
+    "filter": {"all_rows": true},
+    "top_n": 5,
+    "min_mom_rate_pct": 20,
+    "current_volume_gt": 30,
+    "zero_previous_policy": "exclude",
+    "evidence_period": "report_month",
+    "upload_classification": "INTERNAL"
+  }
+}

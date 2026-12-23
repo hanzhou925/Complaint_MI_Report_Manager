@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "report": {
+    "title": "Complaint & CpK Summary",
+    "nrc_title": "NRC Only Complaint Volume & Share Summary",
+    "output_stem": "complaint_cpk_summary",
+    "report_month": null,
+    "image_mth_dt": null,
+    "movement_highlight_threshold_pct": 20
+  },
+  "rows": [
+    {
+      "row_id": "credit_cards_ex_reward",
+      "display_name": "Credit Cards (exclude R+)",
+      "filter": {
+        "all": [
+          {"field": "future_complaint_category", "operator": "eq", "value": "Credit Cards"},
+          {"field": "product_channel", "operator": "not_eq", "value": "Reward+"}
+        ]
+      },
+      "active_customer_source": "bigquery",
+      "active_customer_column": "Active_Cust_Cards",
+      "target_cpk": 0.290,
+      "indent_level": 0
+    },
+    {
+      "row_id": "payme",
+      "display_name": "PayMe",
+      "filter": {
+        "all": [
+          {"field": "future_complaint_category", "operator": "eq", "value": "PayMe"}
+        ]
+      },
+      "active_customer_source": "manual",
+      "manual_active_customer_by_month": {
+        "2025-01": 940000,
+        "2025-02": 942000,
+        "2025-03": 944000,
+        "2025-04": 946000,
+        "2025-05": 948000,
+        "2025-06": 950000,
+        "2025-07": 952000,
+        "2025-08": 954000,
+        "2025-09": 956000,
+        "2025-10": 958000,
+        "2025-11": 960000,
+        "2025-12": 962000,
+        "2026-01": 970000,
+        "2026-02": 978000,
+        "2026-03": 986000,
+        "2026-04": 994000,
+        "2026-05": 1000000,
+        "2026-06": 1010000
+      },
+      "target_cpk": 0.102,
+      "indent_level": 0
+    },
+    {
+      "row_id": "premier",
+      "display_name": "Account / Savings – Premier",
+      "filter": {
+        "all": [
+          {"field": "future_complaint_category", "operator": "eq", "value": "Account / Savings"},
+          {"field": "CUST_SEG", "operator": "eq", "value": "Premier"}
+        ]
+      },
+      "active_customer_column": "Avtive_Cust_Premier",
+      "target_cpk": 0.259,
+      "indent_level": 0
+    },
+    {
+      "row_id": "total",
+      "display_name": "Total",
+      "filter": {"all_rows": true},
+      "active_customer_column": "Active_Cust",
+      "target_cpk": 1.200,
+      "indent_level": 0,
+      "underline": false
+    }
+  ]
+}
