@@ -8,7 +8,7 @@ if not defined MI_PYTHON if exist "%~dp0venv\Scripts\python.exe" set "MI_PYTHON=
 if not defined MI_PYTHON set "MI_PYTHON=python"
 title Complaint MI v1.1 - browser check
 echo Local Chrome test. No company website, login or upload.
-"%MI_PYTHON%" -B -u "%~dp0mi_process_v11\start.py" --check chrome
+"%MI_PYTHON%" -B -u "%~dp0suite.py" --check chrome
 set "CHECK_RC=%ERRORLEVEL%"
 pause
 exit /b %CHECK_RC%
