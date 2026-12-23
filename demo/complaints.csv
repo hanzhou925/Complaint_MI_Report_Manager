@@ -1,0 +1,766 @@
+BANK_FIRST_RECD_DT,COMPLAINT_ITEM_NUMBER,product_channel,future_complaint_category,JOURNEY_GROUPING,complaint_reason_code,CUST_SEG,nr_china_nexus_indc,keyword_field,l1_l2_list,IMAGE_MTH_DT
+2025-01-02,DEMO-0-0-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-0-0-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-0-0-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-0-1-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-0-1-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-0-1-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-0-2-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-0-2-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-0-2-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-0-3-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-0-3-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-0-3-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-0-4-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-0-4-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-0-4-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-0-5-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-0-5-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-0-5-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-0-6-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-0-6-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-0-6-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-0-7-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-0-7-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-0-7-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-0-8-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-0-8-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-0-8-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-0-9-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-0-9-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-0-9-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-0-10-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-0-10-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-0-10-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-0-11-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-0-11-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-0-11-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-0-12-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-0-12-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-0-12-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-0-13-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-0-13-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-0-13-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-0-14-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-0-14-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-0-14-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-0-15-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-0-15-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-0-15-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-3,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-4,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-5,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-6,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-7,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-8,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-9,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-10,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-11,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-12,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-13,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-14,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-15,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-16,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-17,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-18,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-0-16-19,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-0,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-1,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-2,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-3,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-4,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-5,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-6,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-7,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-8,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-9,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-10,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-11,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-12,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-13,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-14,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-15,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-16,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-17,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-18,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-19,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-20,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-21,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-22,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-23,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-24,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-25,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-26,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-27,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-28,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-29,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-30,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-31,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-32,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-33,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-34,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-35,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-36,Life Insurance,Insurance,Policy Services,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-37,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-38,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-39,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-40,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-41,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-42,Life Insurance,Insurance,Policy Services,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-43,Life Insurance,Insurance,Policy Services,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-0-17-44,Life Insurance,Insurance,Policy Services,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-1-0-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-1-0-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-1-0-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-1-0-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-1-1-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-1-1-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-1-1-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-1-1-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-1-2-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-1-2-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-1-2-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-1-2-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-1-3-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-1-3-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-1-3-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-1-3-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-1-4-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-1-4-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-1-4-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-1-4-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-1-5-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-1-5-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-1-5-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-1-5-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-1-6-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-1-6-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-1-6-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-1-6-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-1-7-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-1-7-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-1-7-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-1-7-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-1-8-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-1-8-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-1-8-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-1-8-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-1-9-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-1-9-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-1-9-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-1-9-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-1-10-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-1-10-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-1-10-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-1-10-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-1-11-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-1-11-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-1-11-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-1-11-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-1-12-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-1-12-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-1-12-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-1-12-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-1-13-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-1-13-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-1-13-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-1-13-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-1-14-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-1-14-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-1-14-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-1-14-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-1-15-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-1-15-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-1-15-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-1-15-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-4,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-5,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-6,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-7,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-8,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-9,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-10,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-11,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-12,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-13,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-14,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-15,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-16,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-17,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-18,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-19,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-1-16-20,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-0,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-1,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-2,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-3,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-4,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-5,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-6,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-7,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-8,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-9,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-10,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-11,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-12,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-13,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-14,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-15,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-16,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-17,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-18,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-19,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-20,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-21,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-22,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-23,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-24,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-25,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-26,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-27,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-28,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-29,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-30,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-31,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-32,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-33,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-34,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-35,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-36,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-37,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-38,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-39,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-40,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-41,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-42,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-43,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-44,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-45,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-46,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-1-17-47,Account / Savings - HSBC One,Account / Savings,Account Opening,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-2-0-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-2-0-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-2-0-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-2-0-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-2-0-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-2-1-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-2-1-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-2-1-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-2-1-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-2-1-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-2-2-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-2-2-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-2-2-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-2-2-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-2-2-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-2-3-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-2-3-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-2-3-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-2-3-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-2-3-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-2-4-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-2-4-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-2-4-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-2-4-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-2-4-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-2-5-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-2-5-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-2-5-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-2-5-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-2-5-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-2-6-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-2-6-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-2-6-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-2-6-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-2-6-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-2-7-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-2-7-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-2-7-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-2-7-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-2-7-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-2-8-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-2-8-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-2-8-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-2-8-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-2-8-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-2-9-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-2-9-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-2-9-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-2-9-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-2-9-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-2-10-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-2-10-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-2-10-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-2-10-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-2-10-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-2-11-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-2-11-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-2-11-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-2-11-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-2-11-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-2-12-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-2-12-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-2-12-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-2-12-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-2-12-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-2-13-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-2-13-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-2-13-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-2-13-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-2-13-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-2-14-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-2-14-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-2-14-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-2-14-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-2-14-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-2-15-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-2-15-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-2-15-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-2-15-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-2-15-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-5,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-6,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-7,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-8,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-9,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-10,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-11,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-12,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-13,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-14,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-15,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-16,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-17,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-18,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-19,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-20,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-2-16-21,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-0,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-1,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-2,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-3,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-4,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-5,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-6,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-7,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-8,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-9,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-10,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-11,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-12,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-13,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-14,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-15,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-16,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-17,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-18,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-19,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-20,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-21,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-22,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-23,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-24,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-25,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-26,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-27,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-28,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-29,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-30,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-31,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-32,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-33,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-34,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-35,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-36,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-37,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-38,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-39,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-40,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-41,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-42,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-43,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-44,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-45,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-46,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-47,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-48,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-49,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-2-17-50,Credit Cards & Reward+,Credit Cards,Card Applications,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-3-0-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-3-0-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-3-0-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-3-0-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-3-0-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-3-0-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-3-1-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-3-1-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-3-1-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-3-1-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-3-1-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-3-1-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-3-2-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-3-2-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-3-2-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-3-2-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-3-2-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-3-2-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-3-3-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-3-3-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-3-3-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-3-3-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-3-3-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-3-3-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-3-4-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-3-4-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-3-4-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-3-4-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-3-4-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-3-4-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-3-5-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-3-5-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-3-5-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-3-5-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-3-5-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-3-5-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-3-6-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-3-6-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-3-6-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-3-6-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-3-6-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-3-6-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-3-7-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-3-7-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-3-7-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-3-7-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-3-7-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-3-7-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-3-8-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-3-8-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-3-8-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-3-8-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-3-8-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-3-8-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-3-9-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-3-9-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-3-9-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-3-9-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-3-9-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-3-9-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-3-10-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-3-10-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-3-10-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-3-10-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-3-10-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-3-10-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-3-11-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-3-11-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-3-11-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-3-11-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-3-11-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-3-11-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-3-12-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-3-12-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-3-12-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-3-12-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-3-12-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-3-12-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-3-13-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-3-13-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-3-13-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-3-13-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-3-13-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-3-13-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-3-14-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-3-14-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-3-14-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-3-14-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-3-14-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-3-14-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-3-15-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-3-15-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-3-15-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-3-15-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-3-15-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-3-15-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-6,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-7,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-8,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-9,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-10,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-11,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-12,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-13,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-14,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-15,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-16,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-17,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-18,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-19,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-20,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-21,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-3-16-22,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-0,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-1,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-2,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-3,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-4,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-5,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-6,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-7,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-8,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-9,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-10,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-11,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-12,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-13,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-14,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-15,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-16,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-17,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-18,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-19,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-20,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-21,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-22,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-23,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-24,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-25,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-26,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-27,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-28,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-29,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-30,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-31,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-32,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-33,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-34,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-35,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-36,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-37,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-38,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-39,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-40,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-41,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-42,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-43,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-44,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-45,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-46,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-47,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-48,PayMe,PayMe,Transfers,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-49,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-50,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-51,PayMe,PayMe,Transfers,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-52,PayMe,PayMe,Transfers,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-3-17-53,PayMe,PayMe,Transfers,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-4-0-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-4-0-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-4-0-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-4-0-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-4-0-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-4-0-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-01-02,DEMO-4-0-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-4-1-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-4-1-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-4-1-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-4-1-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-4-1-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-4-1-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-02-02,DEMO-4-1-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-4-2-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-4-2-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-4-2-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-4-2-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-4-2-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-4-2-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-03-02,DEMO-4-2-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-4-3-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-4-3-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-4-3-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-4-3-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-4-3-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-4-3-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-04-02,DEMO-4-3-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-4-4-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-4-4-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-4-4-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-4-4-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-4-4-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-4-4-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-05-02,DEMO-4-4-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-4-5-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-4-5-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-4-5-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-4-5-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-4-5-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-4-5-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-06-02,DEMO-4-5-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-4-6-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-4-6-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-4-6-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-4-6-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-4-6-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-4-6-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-07-02,DEMO-4-6-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-4-7-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-4-7-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-4-7-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-4-7-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-4-7-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-4-7-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-08-02,DEMO-4-7-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-4-8-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-4-8-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-4-8-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-4-8-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-4-8-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-4-8-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-09-02,DEMO-4-8-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-4-9-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-4-9-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-4-9-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-4-9-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-4-9-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-4-9-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-10-02,DEMO-4-9-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-4-10-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-4-10-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-4-10-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-4-10-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-4-10-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-4-10-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-11-02,DEMO-4-10-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-4-11-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-4-11-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-4-11-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-4-11-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-4-11-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-4-11-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2025-12-02,DEMO-4-11-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-4-12-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-4-12-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-4-12-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-4-12-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-4-12-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-4-12-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-01-02,DEMO-4-12-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-4-13-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-4-13-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-4-13-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-4-13-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-4-13-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-4-13-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-02-02,DEMO-4-13-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-4-14-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-4-14-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-4-14-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-4-14-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-4-14-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-4-14-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-03-02,DEMO-4-14-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-4-15-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-4-15-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-4-15-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-4-15-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-4-15-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-4-15-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-04-02,DEMO-4-15-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-7,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-8,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-9,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-10,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-11,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-12,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-13,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-14,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-15,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-16,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-17,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-18,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-19,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-20,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-21,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-22,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-05-02,DEMO-4-16-23,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-0,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-1,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-2,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-3,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-4,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-5,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-6,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-7,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-8,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-9,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-10,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-11,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-12,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-13,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-14,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-15,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-16,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-17,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-18,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-19,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-20,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-21,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-22,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-23,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-24,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-25,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-26,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-27,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-28,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-29,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-30,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-31,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-32,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-33,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-34,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-35,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-36,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-37,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-38,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-39,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-40,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-41,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-42,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-43,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-44,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-45,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-46,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-47,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-48,Account / Savings,Account / Savings,Service Requests,Status,Premier,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-49,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-50,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-51,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-52,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-53,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-54,Account / Savings,Account / Savings,Service Requests,Status,Premier,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-55,Account / Savings,Account / Savings,Service Requests,Status,Other,Resident,Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
+2026-06-02,DEMO-4-17-56,Account / Savings,Account / Savings,Service Requests,Status,Other,NR (Mainland/Macau/Taiwan),Sample request for a status update.,"[{""L1"": ""Service"", ""L2"": ""Status""}]",2026-06-30
